@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 20px;
+      }
+
+      h2 {
+        text-align: center;
+      }
+
+      label {
+        display: inline-block;
+        width: 150px;
+        margin-bottom: 10px;
+      }
+
+      .form-container {
+        background: burlywood;
+        max-width: 400px;
+        margin: auto;
+        padding: 20px;
+        max-width: 400px;
+        border-radius: 5px;
+      }
+
+      input[type="text"]
+        input[type="email"]
+        input[type="number"]
+        input[type="password"] {
+        width: 200px;
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+
+      input[type="submit"] {
+        background-color: #4caf50;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-top: 10px;
+        width: 200px;
+        margin: auto;
+        display: block;
+      }
+
+      input[type="submit"]:hover {
+        background: green;
+      }
+    </style>
+  </head>
+  <body>
+        <h2>User Registration Form</h2>
+
+
+    <div class="form-container">
+      <form id="registrationForm">
+        <label for="fullname">fullname</label>
+        <input 
+        type="text" 
+        id="fullname" />
+        <br /><br />
+
+        <label for="email">Email</label>
+        <input 
+        type="email" 
+        id="email" />
+        <br /><br />
+
+        <label for="age">Age</label>
+        <input type="number" id="age" />
+        <br /><br />
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="use strong password"
+        />
+        <br /><br />
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input 
+        type="password" 
+        id="confirmPassword" />
+        <br /><br />
+
+        <input type="submit" value="Register" />
+      </form>
+    </div>
+
+    <script src="script.js" ></script>
+  </body>
+</html>
+
